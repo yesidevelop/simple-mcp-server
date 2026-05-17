@@ -1,0 +1,28 @@
+[project]
+name = "acme-operations-mcp"
+version = "0.2.0"
+description = "Client-demo MCP operations assistant (customers, orders, tickets)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.2.0",
+]
+
+[project.optional-dependencies]
+openai = [
+    "openai>=1.0.0",
+    "python-dotenv>=1.0.0",
+]
+agents = [
+    "openai-agents>=0.2.0",
+    "python-dotenv>=1.0.0",
+]
+demo = [
+    "openai>=1.0.0",
+    "python-dotenv>=1.0.0",
+    "streamlit>=1.32.0",
+]
+
+[project.scripts]
+mcp-server = "server:main"
+mcp-client = "client:main"
